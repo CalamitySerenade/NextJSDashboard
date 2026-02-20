@@ -4,6 +4,9 @@ import Link from 'next/link';
 import {lusitana} from '@/app/ui/fonts';
 import Image from 'next/image';
 
+
+{/*Anytime we want to ass tailwind css with our custom css, we have to put it inside tick (below esc)
+  And your custom css must have a dollar sign in front of it*/}
 export default function Page() {
   return (
     <main className="flex min-h-screen flex-col p-6">
